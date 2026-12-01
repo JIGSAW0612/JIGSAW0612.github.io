@@ -294,6 +294,7 @@
   <section class="sec" id="news" aria-labelledby="news-h">
     <div class="sec-title"><h2 id="news-h">News</h2></div>
     <ol class="rows">
+      <li><time datetime="2026-12">Dec 2026</time><span><b>SparSTAR</b> is accepted to <b>AAAI 2027</b>.</span></li>
       <li><time datetime="2026-10">Oct 2026</time><span><b>OpenAttention</b> is out on arXiv, with its project page and code.</span></li>
       <li><time datetime="2026-08">Aug 2026</time><span><b>SparSTAR</b> is out on arXiv, with its project page and code.</span></li>
       <li><time datetime="2026-03">Mar 2026</time><span>Started the integrated M.S./Ph.D. program at <b>Sogang University</b>.</span></li>
@@ -305,6 +306,30 @@
       <h2 id="pub-h">Publications</h2>
       <p class="note">* Equal contribution &nbsp;·&nbsp; † Corresponding author</p>
     </div>
+    <h3 class="group">Conference Papers</h3>
+    <article class="pub">
+      <a class="pub-thumb" href="https://jigsaw0612.github.io/SparSTAR_project_page/" aria-label="SparSTAR project page">
+        <img src="assets/sparstar.jpg" width="960" height="593" alt="SparSTAR overview: attention masks reused across clips versus SparSTAR's per-clip dynamic mask" loading="lazy">
+      </a>
+      <div>
+        <p class="venue">AAAI 2027</p>
+        <h4><a href="https://arxiv.org/abs/2608.10519" target="_blank" rel="noopener">SparSTAR: Sparse Attention for SpaceTime AutoRegressive Video Synthesis</a></h4>
+        <p class="authors">
+          <span class="me">Jongbeom Lee</span>*,
+          <a href="https://hyunwoo137.github.io/" target="_blank" rel="noopener">Hyunwoo Yu</a>*,
+          <a href="https://nobody-96.github.io/" target="_blank" rel="noopener">Jincheol Yang</a>,
+          <a href="https://imin-jaemin.github.io/" target="_blank" rel="noopener">Jaemin Choi</a>,
+          <a href="https://vds.sogang.ac.kr/?p=87" target="_blank" rel="noopener">Suk-Ju Kang</a>†
+        </p>
+        <p class="tldr">A training-free block-sparse attention method for video visual autoregressive generation. At each expensive scale, it builds a fresh per-head mask instead of reusing one from an earlier scale or clip, with low selector overhead.</p>
+        <div class="plinks">
+          <a href="https://arxiv.org/abs/2608.10519" target="_blank" rel="noopener">arXiv</a>
+          <a href="https://jigsaw0612.github.io/SparSTAR_project_page/">Project Page</a>
+          <a href="https://github.com/JIGSAW0612/SparSTAR" target="_blank" rel="noopener">Code</a>
+        </div>
+      </div>
+    </article>
+
     <h3 class="group">Preprints</h3>
     <article class="pub">
       <a class="pub-thumb" href="https://hyunwoo137.github.io/OpenAttention/" target="_blank" rel="noopener" aria-label="OpenAttention project page">
@@ -328,29 +353,6 @@
           <a href="https://arxiv.org/abs/2610.30951" target="_blank" rel="noopener">arXiv</a>
           <a href="https://hyunwoo137.github.io/OpenAttention/" target="_blank" rel="noopener">Project Page</a>
           <a href="https://github.com/hyunwoo137/OpenAttention" target="_blank" rel="noopener">Code</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="pub">
-      <a class="pub-thumb" href="https://jigsaw0612.github.io/SparSTAR_project_page/" aria-label="SparSTAR project page">
-        <img src="assets/sparstar.jpg" width="960" height="593" alt="SparSTAR overview: attention masks reused across clips versus SparSTAR's per-clip dynamic mask" loading="lazy">
-      </a>
-      <div>
-        <p class="venue">arXiv 2026</p>
-        <h4><a href="https://arxiv.org/abs/2608.10519" target="_blank" rel="noopener">SparSTAR: Sparse Attention for SpaceTime AutoRegressive Video Synthesis</a></h4>
-        <p class="authors">
-          <span class="me">Jongbeom Lee</span>*,
-          <a href="https://hyunwoo137.github.io/" target="_blank" rel="noopener">Hyunwoo Yu</a>*,
-          <a href="https://nobody-96.github.io/" target="_blank" rel="noopener">Jincheol Yang</a>,
-          <a href="https://imin-jaemin.github.io/" target="_blank" rel="noopener">Jaemin Choi</a>,
-          <a href="https://vds.sogang.ac.kr/?p=87" target="_blank" rel="noopener">Suk-Ju Kang</a>†
-        </p>
-        <p class="tldr">A training-free block-sparse attention method for video visual autoregressive generation. At each expensive scale, it builds a fresh per-head mask instead of reusing one from an earlier scale or clip, with low selector overhead.</p>
-        <div class="plinks">
-          <a href="https://arxiv.org/abs/2608.10519" target="_blank" rel="noopener">arXiv</a>
-          <a href="https://jigsaw0612.github.io/SparSTAR_project_page/">Project Page</a>
-          <a href="https://github.com/JIGSAW0612/SparSTAR" target="_blank" rel="noopener">Code</a>
         </div>
       </div>
     </article>
